@@ -1,0 +1,92 @@
+/* Core Design Tokens and Resets */
+
+:root {
+  /* Soft Pastel Color Palette */
+  --bg-app: #f5f7f5;
+  --bg-card: #ffffff;
+  --primary: #5A7E6B;       /* Soft Sage Green */
+  --primary-light: #EBF2ED; /* Sage tint */
+  --primary-hover: #4A6B59;
+  --accent-rose: #DE9B92;   /* Soft Rose */
+  --accent-rose-light: #FBF0EE;
+  --accent-sand: #EAD5C3;   /* Soft Sand */
+  --accent-blue: #A3B9C9;   /* Soft Blue-Gray */
+  --accent-blue-light: #F0F4F6;
+  
+  --text-primary: #2C3531;  /* Deep Charcoal */
+  --text-secondary: #6B7C72;/* Muted Sage-Slate */
+  --text-light: #9BB0A4;
+  
+  --border-color: #E2ECE6;
+  --border-focus: #B2C8BD;
+  
+  --success: #679F84;       /* Soft Earn Green */
+  --danger: #DF847A;        /* Soft Spend Red */
+  
+  --shadow-sm: 0 4px 12px rgba(90, 126, 107, 0.04);
+  --shadow-md: 0 10px 24px rgba(90, 126, 107, 0.07);
+  --shadow-lg: 0 20px 40px rgba(90, 126, 107, 0.12);
+  
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  
+  --font-heading: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-bounce: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: #e3e8e5; /* Warm grey outer background */
+  color: var(--text-primary);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-light);
+}
+
+/* Typography Utility */
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
